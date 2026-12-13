@@ -1,0 +1,25 @@
+{
+  "settings": {
+    "accountSettings": "Account Settings",
+    "personalProfile": "Personal Profile",
+    "profileSaveSuccess": "Profile updated successfully!",
+    "weightLogSuccess": "Weight log added successfully!",
+    "saveProfile": "Save Profile",
+    "trackWeight": "Track Weight & Composition",
+    "weightKg": "Weight (kg) *",
+    "bodyFatPercent": "Body Fat %",
+    "muscleMassPercent": "Muscle Mass %",
+    "bodyWaterPercent": "Body Water %",
+    "notes": "Notes",
+    "notesPlaceholder": "Notes (e.g. morning weight, post-workout)",
+    "logProgress": "+ Log Progress",
+    "historyLogs": "History Logs",
+    "noLogsYet": "No logs loaded yet. Enter your weight to begin tracking progress.",
+    "tableDate": "Date",
+    "tableWeight": "Weight",
+    "tableFat": "Fat %",
+    "tableMuscle": "Muscle %",
+    "ageYears": "Age (years)",
+    "heightCm": "Height (cm)"
+  }
+}

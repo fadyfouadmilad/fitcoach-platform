@@ -1,0 +1,159 @@
+/* ===== UNIFIED DESIGN SYSTEM ===== */
+:root {
+  /* ===== COLOR PALETTE ===== */
+  --bg-primary: #0b1020;
+  --bg-surface: #0f1724;
+  --bg-surface-raised: #111827;
+  --bg-tertiary: #1f2937;
+  
+  --border-light: rgba(255, 255, 255, 0.06);
+  --border-accent: rgba(59, 130, 246, 0.15);
+  
+  --text-primary: #e6eef8;
+  --text-secondary: #9fb4cc;
+  --text-muted: #7d8fa6;
+  
+  --accent-blue: #2563eb;
+  --accent-blue-hover: #1e40af;
+  --accent-blue-light: #3b82f6;
+  --accent-green: #10b981;
+  --accent-green-hover: #059669;
+  
+  --danger: #ef4444;
+  --danger-bg: rgba(239, 68, 68, 0.08);
+  --success-bg: rgba(16, 185, 129, 0.08);
+  
+  --card-shadow: 0 8px 30px rgba(2, 6, 23, 0.6);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+  
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-full: 9999px;
+  
+  /* ===== GLASS EFFECT ===== */
+  --glass-bg: rgba(15, 23, 36, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  
+  /* ===== TRANSITIONS ===== */
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* ===== TYPOGRAPHY ===== */
+  --font-family-base: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body.light-mode {
+  --bg-primary: #f1f5f9;
+  --bg-surface: #ffffff;
+  --bg-surface-raised: #f8fafc;
+  --bg-tertiary: #e2e8f0;
+  
+  --border-light: rgba(0, 0, 0, 0.08);
+  --border-accent: rgba(37, 99, 235, 0.2);
+  
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  
+  --card-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: rgba(0, 0, 0, 0.08);
+}
+
+/* ===== GLOBAL RESETS ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-family-base);
+  font-size: 16px;
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+body {
+  font-family: var(--font-family-base);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-accent);
+  border-radius: var(--radius-sm);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-blue-light);
+}
+
+/* ===== SHIMMER & ANIMATIONS ===== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp var(--transition-base) forwards;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+/* ===== RTL OVERRIDES ===== */
+[dir="rtl"] {
+  --font-family-base: "Cairo", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+[dir="rtl"] body, 
+[dir="rtl"] input, 
+[dir="rtl"] select, 
+[dir="rtl"] textarea, 
+[dir="rtl"] button {
+  font-family: var(--font-family-base) !important;
+}

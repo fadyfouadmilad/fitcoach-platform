@@ -1,0 +1,13 @@
+{
+  "payment": {
+    "pricingTitle": "Flexible Coaching Packages",
+    "subscribeNow": "Subscribe Now",
+    "checkout": "Secure Checkout",
+    "payNow": "Complete Payment",
+    "discountCode": "Discount Code",
+    "applyCode": "Apply",
+    "totalAmount": "Total to Pay",
+    "paymentSuccess": "Payment completed successfully! Welcome to the team.",
+    "paymentFailed": "Payment transaction failed. Please try another card."
+  }
+}

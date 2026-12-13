@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "about": "مين الكوتش",
+    "certifications": "الشهادات",
+    "results": "التحولات والنتائج",
+    "services": "الخدمات",
+    "plans": "باقات الاشتراك",
+    "contact": "تواصل معايا",
+    "dashboard": "لوحة التحكم",
+    "myProgram": "برنامجي",
+    "settings": "الإعدادات",
+    "billing": "الاشتراك والدفع",
+    "logout": "تسجيل الخروج",
+    "login": "تسجيل الدخول",
+    "signup": "اشتراك جديد",
+    "signedInAs": "مسجل الدخول باسم",
+    "coachDashboard": "لوحة تحكم الكوتش",
+    "myDashboard": "حسابي الشخصي",
+    "footerText": "مدرب فتنس محترف | مدرب شخصي معتمد من NASM. جميع الحقوق محفوظة."
+  },
+  "days": {
+    "Sunday": "الأحد",
+    "Monday": "الإثنين",
+    "Tuesday": "الثلاثاء",
+    "Wednesday": "الأربعاء",
+    "Thursday": "الخميس",
+    "Friday": "الجمعة",
+    "Saturday": "السبت"
+  },
+  "common": {
+    "coach": "المدرب"
+  }
+}

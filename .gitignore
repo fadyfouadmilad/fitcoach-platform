@@ -1,0 +1,69 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+# package-lock.json is committed for reproducible installs
+yarn.lock
+
+# Deprecated/Duplicate Files
+backend/templates/
+
+# Build & Distribution
+dist/
+build/
+*.tsbuildinfo
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temp files
+tmp/
+temp/
+*.tmp
+
+# OS Files
+.Thumbs.db
+.DS_Store
+desktop.ini
+
+# uploads (keep directory but ignore uploaded files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Optional npm cache
+.npm
+
+# Bundle analyzer
+dist/
+
+# Misc
+*.pid
+*.seed
+
+# Root uploads folder (user-uploaded files)
+/uploads/
+
+# SRS screenshot/video tooling, its logs, login states, test accounts and recordings
+tools/srs-screenshots/

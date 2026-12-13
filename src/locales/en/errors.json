@@ -1,0 +1,11 @@
+{
+  "errors": {
+    "serverError": "A server error occurred. Please refresh or try again later.",
+    "unauthorized": "Access unauthorized. Please log in first.",
+    "emailNotMatch": "Email does not match your account.",
+    "deleteAccountSuccess": "Account deleted successfully. You will be logged out.",
+    "deleteAccountError": "Error occurred while deleting account.",
+    "unableGenerateRecipe": "Gemini AI was unable to generate a recipe. Try again.",
+    "unableFindAlts": "Unable to find alternatives at this time."
+  }
+}

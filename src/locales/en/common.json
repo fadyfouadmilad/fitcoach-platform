@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "certifications": "Certifications",
+    "results": "Results",
+    "services": "Services",
+    "plans": "Plans",
+    "contact": "Contact",
+    "dashboard": "Dashboard",
+    "myProgram": "My Program",
+    "settings": "Settings",
+    "billing": "Subscription & billing",
+    "logout": "Logout",
+    "login": "Login",
+    "signup": "Sign Up",
+    "signedInAs": "Signed in as",
+    "coachDashboard": "Coach Dashboard",
+    "myDashboard": "My Dashboard",
+    "footerText": "Professional Fitness Coach | NASM Certified Personal Trainer. All rights reserved."
+  },
+  "days": {
+    "Sunday": "Sunday",
+    "Monday": "Monday",
+    "Tuesday": "Tuesday",
+    "Wednesday": "Wednesday",
+    "Thursday": "Thursday",
+    "Friday": "Friday",
+    "Saturday": "Saturday"
+  },
+  "common": {
+    "coach": "Coach"
+  }
+}

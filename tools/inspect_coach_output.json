@@ -1,0 +1,17 @@
+{
+  "coachEmail": "fadyfouad012@gmail.com",
+  "timestamp": "2026-02-24T23:07:32.837Z",
+  "coach": {
+    "id": 5,
+    "email": "fadyfouad012@gmail.com",
+    "first_name": "Fady",
+    "last_name": "Fouad"
+  },
+  "assignments_source": "subscriptions_fallback",
+  "assignments": [],
+  "workout_plans": [],
+  "diet_plans": [],
+  "exercises": [],
+  "meals": [],
+  "subscriptions": []
+}

@@ -1,0 +1,10 @@
+{
+  "notifications": {
+    "title": "Notifications",
+    "noNotifications": "No new notifications.",
+    "markAllRead": "Mark all as read",
+    "newWorkout": "New workout plan has been assigned!",
+    "newDiet": "New diet nutrition plan has been assigned!",
+    "subExtended": "Subscription extended successfully!"
+  }
+}

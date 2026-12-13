@@ -1,0 +1,25 @@
+{
+  "settings": {
+    "accountSettings": "إعدادات الحساب الشخصي",
+    "personalProfile": "الملف التعريفي",
+    "profileSaveSuccess": "تم تحديث الملف الشخصي بنجاح!",
+    "weightLogSuccess": "تم تسجيل قياسات الوزن والجسم بنجاح!",
+    "saveProfile": "حفظ التغييرات",
+    "trackWeight": "متابعة الوزن وقياسات الجسم",
+    "weightKg": "الوزن (بالكيلو غرام) *",
+    "bodyFatPercent": "نسبة الدهون %",
+    "muscleMassPercent": "نسبة العضلات %",
+    "bodyWaterPercent": "نسبة الماء %",
+    "notes": "ملاحظات إضافية",
+    "notesPlaceholder": "ملاحظات (مثال: القياس في الصباح الباكر، بعد التمرين)",
+    "logProgress": "+ تسجيل القياس الحالي",
+    "historyLogs": "سجل القياسات السابقة",
+    "noLogsYet": "مفيش قياسات مسجلة حتى الآن. أدخل وزنك الحالي لبدء متابعة تقدمك.",
+    "tableDate": "التاريخ",
+    "tableWeight": "الوزن",
+    "tableFat": "الدهون %",
+    "tableMuscle": "العضلات %",
+    "ageYears": "العمر (بالسنوات)",
+    "heightCm": "الطول (بالسنتيمتر)"
+  }
+}

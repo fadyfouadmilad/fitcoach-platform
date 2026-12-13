@@ -1,0 +1,11 @@
+{
+  "client": {
+    "dashboardTitle": "Client Dashboard",
+    "myCoach": "My Coach: Ahmed Hashem",
+    "contactCoach": "Contact Coach via WhatsApp",
+    "weeklyCheckin": "Weekly Progress Check-in",
+    "completeCheckin": "Submit Weekly Form",
+    "checkinTitle": "Client Check-in Form",
+    "checkinSuccess": "Check-in submitted successfully!"
+  }
+}

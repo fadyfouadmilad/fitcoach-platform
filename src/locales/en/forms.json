@@ -1,0 +1,8 @@
+{
+  "forms": {
+    "required": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "minLength": "Too short",
+    "submit": "Submit"
+  }
+}
